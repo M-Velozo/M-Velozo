@@ -1,10 +1,12 @@
-# Olá, eu sou o Marco Velozo 👋
+# Marco Velozo · Desenvolvedor Java Júnior (Back-end)
 
-**Desenvolvedor de Software Júnior** com foco em **backend Java (Java 21 + Spring Boot)** e experiência em projetos full stack, web e mobile.
+**Java 21 · Spring Boot · APIs REST · PostgreSQL · JPA/Hibernate · testes automatizados**
 
-Sou formado em **Matemática (IFMA)** e estou concluindo **Análise e Desenvolvimento de Sistemas (PUC Minas)**. Gosto de transformar regras de negócio em código claro, validado e testado.
-
-📍 São Luís – MA · 🔎 Aberto a oportunidades no **Sul do Brasil** (disponibilidade para mudança para Santa Catarina) · presencial, híbrido ou remoto
+- 💼 **Desenvolvedor de Software na AlphaTech IA** desde set/2025: backend Java/Spring Boot, app React Native e integração com serviço de IA (Python/FastAPI)
+- 🧪 Escrevo regras de negócio com validação e testes (JUnit 5, AssertJ, Testcontainers) e CI no GitHub Actions
+- 🎓 Matemática (IFMA) · Análise e Desenvolvimento de Sistemas (PUC Minas, conclusão prevista para dez/2026)
+- 🎯 Buscando vaga de **Desenvolvedor Java / Back-end Júnior** · presencial, híbrido ou remoto · disponível para mudança
+- 📫 [marcoaureliof2@hotmail.com](mailto:marcoaureliof2@hotmail.com) · [LinkedIn](https://www.linkedin.com/in/m-velozo)
 
 ---
 
